@@ -1,0 +1,5 @@
+SwitOS-style Gizlet launcher
+Based on the Gizlet OS launcher: https://github.com/gizlet/os
+Copyright the Gizlet OS contributors, licensed under the Apache License 2.0.
+Modifications for the SwitOS-style home, battery meter and lock screen by yilol, 2026.
+This distribution includes a modified `gizlet-launcher` binary and install scripts.
